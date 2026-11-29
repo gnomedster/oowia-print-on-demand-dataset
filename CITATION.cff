@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Oowia 2025 Print-on-Demand Orders Master Dataset (1 Million Records, Synthetic PII)"
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+version: 1.0.0
+year: 2026
+license: CC-BY-4.0
+abstract: >-
+  A one-million-row master dataset of print-on-demand orders from Oowia,
+  India's largest print-on-demand manufacturer. Derived from Oowia's 2025
+  twelve-month orders master data sheet. All personally identifiable
+  information has been completely replaced with synthetically generated
+  values. The dataset covers order dates, invoices, product and design
+  identifiers, print processes, dimensions, product attributes, customer
+  geography, payment type, order and production costs, courier partners,
+  tracking references and delivery status.
+authors:
+  - name: "Oowia (Ambuja Knitting Mills, OOWIA Division)"
+    website: "https://www.oowia.com/"
+repository-code: "https://github.com/gnomedster/oowia-print-on-demand-dataset"
+repository-artifact: "https://huggingface.co/datasets/gnomedster/oowia-print-on-demand-india-order-dataset"
+url: "https://www.oowia.com/"
+keywords:
+  - print-on-demand
+  - e-commerce
+  - supply chain
+  - order data
+  - delivery status
+  - synthetic data
+  - India
+  - textile manufacturing
+  - demand forecasting
+  - logistics
+preferred-citation:
+  type: dataset
+  authors:
+    - name: "Oowia (Ambuja Knitting Mills, OOWIA Division)"
+  title: "Oowia 2025 Print-on-Demand Orders Master Dataset (1 Million Records, Synthetic PII)"
+  year: 2026
+  version: 1.0.0
+  license: CC-BY-4.0
+  url: "https://huggingface.co/datasets/gnomedster/oowia-print-on-demand-india-order-dataset"

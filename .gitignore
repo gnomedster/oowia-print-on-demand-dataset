@@ -1,0 +1,17 @@
+# Data is hosted on Hugging Face and Kaggle, not in this repo
+data.csv
+*.csv
+DO NOT READ/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
