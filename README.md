@@ -59,4 +59,7 @@ See `CITATION.cff`, or the suggested text in the [dataset card](https://huggingf
 
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Attribute Oowia, link to the license, indicate any changes, and do not imply endorsement.
 
-Official website: [https://www.oowia.com/](https://www.oowia.com/)
+## Official links
+
+- Website: [https://www.oowia.com/](https://www.oowia.com/)
+- Blog post: [A million of our orders, now public](https://www.oowia.com/blog/a-million-of-our-orders-now-public)
